@@ -1,0 +1,11 @@
+ # Archivos de Node
+/node_modules
+npm-debug.log
+yarn-error.log
+
+# Archivos de Entorno
+.env
+.env.local
+
+# Archivos de Build
+/dist
